@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowDown, ArrowDownRight, ArrowUpRight, Menu, X } from "lucide-react";
+import { release } from "./release";
 import { Modes, type Mode } from "./modes";
 import { Reader, Device } from "./reader";
 
@@ -151,9 +152,9 @@ export function Experience() {
               One private reader for Android.
             </p>
             <div className="actions">
-              <a className="primary" href="#download">
+              <a className="primary" href={release.apk}>
                 <Android />
-                Get for Android
+                {release.label}
               </a>
               <a className="secondary" href="#reader">
                 Try the reader <ArrowDownRight />

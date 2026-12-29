@@ -12,8 +12,9 @@ import {
   Images,
 } from "lucide-react";
 import { Experience, Header } from "./experience";
+import { Checksum } from "./checksum";
+import { release, repo } from "./release";
 
-const repo = "https://github.com/Vdcds/eldor";
 const formats = [
   {
     title: "Comics",
@@ -164,24 +165,26 @@ export default function Home() {
           </div>
           <div>
             <h2 data-reveal>A quieter world awaits.</h2>
-            <h3 data-reveal>Android · v0.5.0 preview</h3>
             <p data-reveal>
-              New in this edition are 3D page curls, Sepia and OLED themes, a
-              sleep timer and a full library backup.
-            </p>
-            <p data-reveal>
-              The v0.5.0 APK is still in preparation. Check GitHub for downloads
-              or build Eldor from source.
+              This standalone Android release adds 3D page curls, Sepia and OLED
+              themes, a sleep timer and full library backups.
             </p>
             <div className="actions" data-reveal>
-              <a className="primary" href={repo + "/releases"}>
+              <span className="release-meta">{release.metadata}</span>
+              <a className="primary" href={release.apk}>
                 <Download />
-                Android releases
-              </a>
-              <a className="text-link" href={repo + "#setup"}>
-                Build from source <ArrowUpRight />
+                {release.label}
               </a>
             </div>
+            <div className="release-links" data-reveal>
+              <a className="text-link" href={release.notes}>
+                Release notes <ArrowUpRight size={17} />
+              </a>
+              <a className="text-link" href={repo}>
+                Source code <ArrowUpRight size={17} />
+              </a>
+            </div>
+            <Checksum />
           </div>
         </section>
       </main>

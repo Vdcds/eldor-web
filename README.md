@@ -15,4 +15,4 @@ Use pnpm 10.33 with Node.js 22 or newer. Run `pnpm install --frozen-lockfile` an
 
 ## Publishing a new Android release
 
-Check the [app releases](https://github.com/Vdcds/eldor/releases) and update the download section in `app/page.tsx` when a public APK is ready. Vercel supplies the production domain for canonical and Open Graph URLs.
+Check the [app releases](https://github.com/Vdcds/eldor/releases) and update the version, size, Android requirement and SHA-256 in `app/release.ts`. Both download buttons use these values. Update the highlights in `app/page.tsx` and verify the published APK against the checksum. Vercel supplies the production domain for canonical and Open Graph URLs.
