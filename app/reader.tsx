@@ -291,6 +291,7 @@ function Comic() {
           aria-pressed={focused}
           className={`comic-page ${filter} ${focused ? "focused" : ""}`}
           onPointerDown={(e) => {
+            if (!e.isPrimary || e.button !== 0) return;
             e.currentTarget.setPointerCapture(e.pointerId);
             start.current = { x: e.clientX, y: e.clientY };
             if (!focused) point(e);
@@ -299,13 +300,14 @@ function Comic() {
             if (focused) point(e);
           }}
           onClick={(e) => {
-            if (e.detail === 0) {
-              focus();
-              return;
-            }
+            if (e.detail === 0) focus();
+          }}
+          onPointerUp={(e) => {
+            if (!e.isPrimary || e.button !== 0) return;
             const dx = e.clientX - start.current.x;
             if (!focused && Math.abs(dx) > 36) {
-              move(dx > 0 === rtl ? 1 : -1);
+              const swipedRight = dx > 0;
+              move(swipedRight === rtl ? 1 : -1);
               return;
             }
             if (!focused || Math.hypot(dx, e.clientY - start.current.y) < 8)
