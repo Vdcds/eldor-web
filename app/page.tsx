@@ -185,6 +185,9 @@ export default function Home() {
               </ApkDownload>
             </div>
             <div className="release-links" data-reveal>
+              <a className="text-link" href={release.mirror}>
+                GitHub mirror <ArrowUpRight size={17} />
+              </a>
               <a className="text-link" href={release.notes}>
                 Release notes <ArrowUpRight size={17} />
               </a>

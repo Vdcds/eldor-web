@@ -8,16 +8,15 @@ export function ApkDownload({ children }: { children: ReactNode }) {
       <a
         className="primary"
         href={release.apk}
-        target="_blank"
-        rel="noopener noreferrer"
+        download={release.filename}
         aria-describedby={hintId}
       >
         {children}
         {release.label}
       </a>
       <small id={hintId} className="download-hint">
-        Using an in-app browser? Open in Chrome, and tap “Download anyway” if
-        Android asks.
+        Direct same-origin download. Tap “Download anyway” if Android asks, then
+        open the APK to install.
       </small>
     </>
   );
