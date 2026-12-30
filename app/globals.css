@@ -1051,9 +1051,18 @@ dd {
   min-width: 0;
 }
 .release-meta {
-  font: 400 clamp(13px, 1.15vw, 16px) var(--mono);
+  font: 400 clamp(12px, 1.15vw, 16px) var(--mono);
   color: var(--moon);
   width: 100%;
+}
+.download-hint {
+  width: 100%;
+  color: var(--muted);
+  font: 400 14px/1.5 var(--sans);
+  text-wrap: pretty;
+}
+.lead .download-hint {
+  display: none;
 }
 .release .actions {
   margin-top: 32px;
@@ -1417,6 +1426,11 @@ footer > span {
   }
 }
 @media (max-width: 520px) {
+  .lead .download-hint {
+    display: block;
+    color: var(--moon);
+    text-wrap: balance;
+  }
   .lead .actions {
     flex-direction: column;
     width: min(100%, 320px);

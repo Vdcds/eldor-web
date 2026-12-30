@@ -12,6 +12,7 @@ import {
   Images,
 } from "lucide-react";
 import { Experience, Header } from "./experience";
+import { ApkDownload } from "./apk-download";
 import { Checksum } from "./checksum";
 import { release, repo } from "./release";
 
@@ -179,10 +180,9 @@ export default function Home() {
             </p>
             <div className="actions" data-reveal>
               <span className="release-meta">{release.metadata}</span>
-              <a className="primary" href={release.apk}>
+              <ApkDownload>
                 <Download />
-                {release.label}
-              </a>
+              </ApkDownload>
             </div>
             <div className="release-links" data-reveal>
               <a className="text-link" href={release.notes}>
