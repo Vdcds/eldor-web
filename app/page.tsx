@@ -18,15 +18,15 @@ import { release, repo } from "./release";
 const formats = [
   {
     title: "Comics",
-    type: "CBZ / CBR",
+    type: "CBZ / CBR / CB7 / CBT",
     image: "ashen-road",
     icon: PanelsTopLeft,
     description:
-      "Open an archive and swipe through the pages. Tap Focus to read the smallest lettering.",
+      "Swipe through comic archives, including RAR and 7Z files. Tap Focus to read the smallest lettering.",
   },
   {
     title: "Books",
-    type: "EPUB",
+    type: "EPUB / TXT / MD",
     image: "green-between",
     icon: BookOpen,
     description:
@@ -90,8 +90,8 @@ export default function Home() {
           <div className="intro">
             <h2 data-reveal>A shelf of your own.</h2>
             <p data-reveal>
-              Open a single file or choose a folder. Eldor remembers where you
-              left off in each story.
+              In Files, Chrome, Telegram or WhatsApp, tap a file and choose
+              “Open with Eldor” to start reading or listening.
             </p>
           </div>
           <div className="shelf">
@@ -164,10 +164,15 @@ export default function Home() {
             />
           </div>
           <div>
-            <h2 data-reveal>A quieter world awaits.</h2>
+            <h2 data-reveal>Zero-Friction Library</h2>
             <p data-reveal>
-              This standalone Android release adds 3D page curls, Sepia and OLED
-              themes, a sleep timer and full library backups.
+              To scan your phone in one tap, grant Eldor “All files access” in
+              Android. Find books, comics, manga, PDFs and audiobooks in
+              Downloads, Books, Documents, Telegram and WhatsApp Documents.
+            </p>
+            <p data-reveal>
+              Pick what to add. Eldor indexes scanned ZIP and CBZ archives, PDFs
+              and audiobooks in place without copying the files.
             </p>
             <div className="actions" data-reveal>
               <span className="release-meta">{release.metadata}</span>
