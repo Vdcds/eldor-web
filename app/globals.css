@@ -1396,9 +1396,6 @@ footer > span {
   .release {
     gap: 32px;
   }
-  .release h2 {
-    max-width: 14ch;
-  }
   .vista {
     aspect-ratio: 1.15;
   }

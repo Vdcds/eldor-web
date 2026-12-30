@@ -90,8 +90,10 @@ export default function Home() {
           <div className="intro">
             <h2 data-reveal>A shelf of your own.</h2>
             <p data-reveal>
-              In Files, Chrome, Telegram or WhatsApp, tap a file and choose
-              “Open with Eldor” to start reading or listening.
+              Choose “Open with Eldor” in Files, Chrome, Telegram or WhatsApp.
+              For a one-tap phone scan, grant Eldor “All files access” in
+              Android. Eldor indexes scanned ZIP and CBZ archives, PDFs and
+              audiobooks in place.
             </p>
           </div>
           <div className="shelf">
@@ -125,8 +127,9 @@ export default function Home() {
                 reading progress. Restore them together after a reinstall.
               </p>
               <p data-reveal>
-                Reading works offline. Online tools like MangaDex and word
-                lookup connect when you choose to use them.
+                Reading works offline. Eldor checks GitHub for updates
+                automatically. MangaDex and word lookup connect only when you
+                use them.
               </p>
             </div>
             <dl data-reveal>
@@ -164,15 +167,15 @@ export default function Home() {
             />
           </div>
           <div>
-            <h2 data-reveal>Zero-Friction Library</h2>
+            <h2 data-reveal>Automatic update notifications</h2>
             <p data-reveal>
-              To scan your phone in one tap, grant Eldor “All files access” in
-              Android. Find books, comics, manga, PDFs and audiobooks in
-              Downloads, Books, Documents, Telegram and WhatsApp Documents.
+              Eldor checks GitHub Releases when you open the app and every 12
+              hours in the background. No account or push server required.
             </p>
             <p data-reveal>
-              Pick what to add. Eldor indexes scanned ZIP and CBZ archives, PDFs
-              and audiobooks in place without copying the files.
+              When a new version arrives, tap the Android notification or the
+              banner on Home to download the APK. You can dismiss the banner and
+              check for updates later in Profile.
             </p>
             <div className="actions" data-reveal>
               <span className="release-meta">{release.metadata}</span>
